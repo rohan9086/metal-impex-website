@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metal Impex — Aluminium & Non-Ferrous Scrap, Jaipur | Import · Processing · Trading</title>
+<meta name="description" content="Metal Impex, Jaipur — sourcing network for aluminium scrap and non-ferrous scrap. Importing from across the globe, processing, sorting and baling in Rajasthan. Genuine buyers, please quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#101114;--panel:#1a1c20;--ink:#f2f1ec;--muted:#a7abb6;--orange:#ff6a00;--line:rgba(255,255,255,.13);--paper:#f4f2ec;--dark:#14161a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--coal);color:var(--ink);line-height:1.65;overflow-x:clip}
+h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.02}
+img,svg{max-width:100%}
+.wrap{max-width:1220px;margin:0 auto;padding-left:24px;padding-right:24px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);display:inline-flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:30px;height:2px;background:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15.5px;padding:15px 28px;border-radius:6px;text-decoration:none;transition:.22s;border:1.5px solid transparent}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,106,0,.35)}
+.btn-line{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.topbar{background:#000;color:#c9cdd6;font-size:13px;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(16,17,20,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:13px;text-decoration:none;color:#fff}
+.logo-mark{width:46px;height:46px;border:2.5px solid var(--orange);display:grid;place-items:center;font-family:'Archivo';font-weight:800;font-size:19px;color:#fff}
+.logo b{font-family:'Archivo';font-size:17px;letter-spacing:.04em}
+.logo small{display:block;font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.nav-links a:hover{color:var(--orange)}
+.nav .btn{padding:11px 22px}
+.menu-btn{display:none;background:none;border:1.5px solid var(--line);border-radius:8px;width:46px;height:46px;font-size:21px;cursor:pointer;color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 560px at 78% 30%,rgba(255,106,0,.16),transparent 62%),var(--coal)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(780px 540px at 76% 42%,#000 20%,transparent 78%);-webkit-mask-image:radial-gradient(780px 540px at 76% 42%,#000 20%,transparent 78%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding-top:76px;padding-bottom:70px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:800;text-transform:uppercase;margin:18px 0}
+.hero h1 .hl{color:var(--orange)}
+.hero p.lead{font-size:17.5px;color:#c9cdd6;max-width:47ch}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.hero-meta span{border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:600}
+/* bale animation */
+.bale-scene{position:relative;text-align:center}
+.press{width:min(400px,84vw);margin:0 auto;position:relative}
+.press-top{height:34px;background:linear-gradient(#3a3e46,#22252b);border-radius:8px 8px 0 0;border:1px solid var(--line);animation:pressDown 7.6s cubic-bezier(.45,0,.25,1) infinite;position:relative;z-index:3}
+.press-top:after{content:"HYDRAULIC PRESS";position:absolute;inset:0;display:grid;place-items:center;font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.3em;color:#c9cdd6}
+.bale-box{border:1.5px dashed rgba(255,255,255,.25);border-top:none;height:270px;position:relative;overflow:hidden;background:rgba(255,255,255,.02)}
+.scrap-pieces{position:absolute;left:8%;right:8%;bottom:14px;display:flex;flex-wrap:wrap;gap:7px;justify-content:center;animation:squeeze 7.6s cubic-bezier(.45,0,.25,1) infinite;transform-origin:bottom center}
+.scrap-pieces i{display:block;border-radius:3px;background:linear-gradient(135deg,#d7dde8,#8b94a5)}
+.scrap-pieces i:nth-child(3n){background:linear-gradient(135deg,#ffb37a,#c75b16)}
+.scrap-pieces i:nth-child(4n){background:linear-gradient(135deg,#f4e3b2,#a97e2f)}
+.bale-label{margin-top:18px;font-family:'Archivo';font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:17px}
+.bale-label span{color:var(--orange)}
+@keyframes pressDown{0%,14%{transform:translateY(0)}46%,74%{transform:translateY(118px)}96%,100%{transform:translateY(0)}}
+@keyframes squeeze{0%,14%{transform:scaleY(1)}46%,74%{transform:scaleY(.42)}96%,100%{transform:scaleY(1)}}
+/* marquee */
+.marquee{background:var(--orange);color:#fff;overflow:hidden;padding:14px 0}
+.marquee-track{display:flex;width:max-content;animation:scrollx 24s linear infinite}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.marquee-track span{font-family:'Archivo';font-weight:700;font-size:14.5px;letter-spacing:.14em;text-transform:uppercase;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.marquee-track span:after{content:"◆";font-size:9px;color:#14161a}
+/* stats */
+.stats{background:#000;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:40px;padding-bottom:40px}
+.stat b{font-family:'Archivo';font-size:clamp(27px,3.4vw,42px);font-weight:800;color:#fff;display:block;line-height:1}
+.stat b em{font-style:normal;color:var(--orange)}
+.stat span{font-size:13.5px;color:var(--muted)}
+/* sections */
+.sec{padding:76px 0}
+.sec.light{background:var(--paper);color:var(--dark)}
+.sec.light .sec-head p{color:#5b6577}
+.sec-head{max-width:740px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(30px,4.2vw,48px);font-weight:800;text-transform:uppercase;margin:14px 0 12px}
+.sec-head p{color:var(--muted);font-size:16.5px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}
+.prod-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.prod{background:#fff;border:1px solid rgba(20,22,26,.12);border-radius:16px;overflow:hidden;transition:.3s;display:flex;flex-direction:column;color:var(--dark)}
+.prod:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(20,22,26,.16)}
+.prod .ph{height:240px;overflow:hidden;position:relative;background:#dfe3ea}
+.prod .ph img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .6s ease}
+.prod:hover .ph img{transform:scale(1.05)}
+.prod .tag{position:absolute;top:14px;left:14px;background:#fff;color:var(--orange);font-family:'IBM Plex Mono';font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.prod .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.prod h3{font-size:21px;font-weight:700;margin-bottom:8px}
+.prod p{color:#5b6577;font-size:14.5px;flex:1}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.chips span{font-family:'IBM Plex Mono';font-size:12px;font-weight:600;background:var(--paper);border:1px solid rgba(20,22,26,.13);padding:5px 11px;border-radius:999px}
+.prod .enq{font-weight:700;color:var(--orange);text-decoration:none;font-size:15px}
+/* grade selector */
+.grade-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.grade-btns{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.grade-btns button{font-family:'IBM Plex Mono';font-weight:600;font-size:14.5px;padding:12px 19px;border-radius:999px;border:1.5px solid var(--line);background:rgba(255,255,255,.04);color:#fff;cursor:pointer;transition:.2s}
+.grade-btns button.active{background:var(--orange);border-color:var(--orange)}
+.grade-card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:34px 30px}
+.grade-card .g-name{font-family:'Archivo';font-weight:800;font-size:30px;text-transform:uppercase}
+.grade-card .g-name span{color:var(--orange)}
+.grade-rows{margin-top:20px;display:grid;gap:0}
+.grade-rows div{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-top:1px solid var(--line);font-size:14.5px}
+.grade-rows b{font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.grade-rows span{text-align:right;font-weight:600}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{border:1px solid var(--line);border-radius:16px;padding:26px 24px;background:rgba(255,255,255,.03)}
+.step .num{font-family:'Archivo';font-weight:800;font-size:34px;color:var(--orange)}
+.step h3{font-size:18px;margin:12px 0 8px;text-transform:uppercase}
+.step p{color:var(--muted);font-size:14.5px}
+/* contact */
+.contact{background:#000}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.contact h2{font-size:clamp(30px,4vw,46px);font-weight:800;text-transform:uppercase;margin:14px 0}
+.contact .lead{color:#b9c0cd;max-width:45ch}
+.c-rows{margin-top:30px;display:grid;gap:18px}
+.c-row{display:flex;gap:15px;align-items:flex-start}
+.c-row .ic{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-size:19px;flex:none}
+.c-row b{display:block;font-size:15px}
+.c-row span,.c-row a{color:#b9c0cd;font-size:14.5px;text-decoration:none}
+.quote{background:#fff;color:var(--dark);border-radius:20px;padding:30px}
+.quote h3{font-size:22px;margin-bottom:6px}
+.quote p{color:#5b6577;font-size:14px;margin-bottom:20px}
+.quote label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.quote input,.quote select,.quote textarea{width:100%;padding:13px 15px;border:1.5px solid rgba(20,22,26,.15);border-radius:10px;font-family:inherit;font-size:16px;background:var(--paper)}
+.quote .btn{width:100%;justify-content:center;margin-top:22px}
+.quote .note{font-size:12.5px;color:#8a93a5;margin-top:12px;text-align:center}
+footer{background:#08090b;color:#8f96a5;padding:54px 0 0;font-size:14.5px;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;padding-bottom:40px}
+footer h4{color:#fff;font-family:'Archivo';font-size:16px;margin-bottom:16px;text-transform:uppercase;letter-spacing:.06em}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a{color:#8f96a5;text-decoration:none}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.09);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
+.mobile-bar{display:none}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .wrap{padding-left:20px;padding-right:20px}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--coal);flex-direction:column;align-items:flex-start;padding:20px;gap:18px;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .nav .btn{display:none}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .topbar .wrap span:first-child{display:none}
+  .eyebrow{font-size:11px;letter-spacing:.13em;white-space:nowrap}
+  .hero-grid{grid-template-columns:1fr;gap:16px;padding-top:40px;padding-bottom:46px}
+  .hero h1{font-size:43px}
+  .hero p.lead{font-size:15.5px}
+  .hero-ctas{flex-wrap:nowrap;gap:9px}
+  .hero-ctas .btn{flex:1 1 0;justify-content:center;padding:14px 8px;font-size:13.5px;white-space:nowrap}
+  .hero-meta span{font-size:11.5px;padding:7px 12px}
+  .press{width:min(330px,86vw)}
+  .bale-box{height:230px}
+  .marquee-track{animation-duration:17s}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:0;padding-top:28px;padding-bottom:28px}
+  .stat{padding:14px 8px}
+  .sec{padding:54px 0}
+  .prod-grid{grid-template-columns:1fr;gap:18px}
+  .prod .ph{height:200px}
+  .grade-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .quote{padding:24px 20px}
+  body{padding-bottom:72px}
+  .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#14161a;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mobile-bar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:13.5px;padding:13px 4px;border-radius:10px;white-space:nowrap}
+  .mb-ig{background:rgba(255,255,255,.08);color:#fff}
+  .mb-quote{background:var(--orange);color:#fff}
+  .mb-prod{background:#fff;color:#14161a}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Aluminium &amp; Non-Ferrous Scrap · Importing From Across The Globe</span>
+  <span>Jaipur, Rajasthan · <a href="https://www.instagram.com/metal_impex" target="_blank" rel="noopener">@metal_impex</a></span>
+</div></div>
+
+<header><div class="wrap nav">
+  <a class="logo" href="#">
+    <span class="logo-mark">MI</span>
+    <span><b>METAL IMPEX</b><small>Scrap · Import · Processing</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#material">Material</a>
+    <a href="#grades">Grades</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-orange" href="#contact">Quote Your Lot</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+</div></header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Aluminium &amp; Non-Ferrous Scrap</span>
+      <h1>Scrap In.<br><span class="hl">Value</span> Out.</h1>
+      <p class="lead">Sourcing network for aluminium and non-ferrous scrap — importing from across the globe, processing and baling in Jaipur, supplying genuine buyers across India.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-orange" href="#contact">Quote Your Lot</a>
+        <a class="btn btn-line" href="#material">View Material ↓</a>
+      </div>
+      <div class="hero-meta">
+        <span>Global Imports</span><span>Sorted &amp; Baled</span><span>Genuine Buyers Only</span>
+      </div>
+    </div>
+    <div class="bale-scene" aria-hidden="true">
+      <div class="press">
+        <div class="press-top"></div>
+        <div class="bale-box">
+          <div class="scrap-pieces" id="scrapPieces"></div>
+        </div>
+      </div>
+      <div class="bale-label">Loose Scrap → <span>High-Density Bale</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+  <span>Aluminium Extrusion 6063</span><span>Section Scrap</span><span>Taint Tabor</span><span>Non-Ferrous Scrap</span><span>Imported Lots</span><span>Sorted &amp; Baled</span>
+</div></div>
+
+<section class="stats"><div class="wrap stats-grid">
+  <div class="stat"><b>Global</b><span>Import sourcing network</span></div>
+  <div class="stat"><b>0.5<em>%</em></b><span>Attachment on section lots</span></div>
+  <div class="stat"><b>6063</b><span>Extrusion grade available</span></div>
+  <div class="stat"><b>Jaipur</b><span>Processing &amp; baling base</span></div>
+</div></section>
+
+<!-- MATERIAL -->
+<section class="sec light" id="material"><div class="wrap">
+  <div class="sec-head reveal">
+    <span class="eyebrow">Material Available</span>
+    <h2>What We Trade</h2>
+    <p>Imported and domestic lots, sorted and processed before dispatch. Only genuine buyers — please quote with quantity and delivery city.</p>
+  </div>
+  <div class="prod-grid">
+    <article class="prod reveal">
+      <div class="ph"><img src="img/extrusion.jpg" alt="Aluminium extrusion scrap bundles"><span class="tag">6063 Grade</span></div>
+      <div class="body"><h3>Aluminium Extrusion Scrap</h3>
+        <p>Clean 6063 extrusion and section scrap with low attachment — the grade remelters and extruders ask for by name.</p>
+        <div class="chips"><span>6063</span><span>Section</span><span>0.5% Attachment</span></div>
+        <a class="enq" href="#contact">Quote this material →</a>
+      </div>
+    </article>
+    <article class="prod reveal d1">
+      <div class="ph"><img src="img/bales.jpg" alt="Compressed aluminium scrap bales"><span class="tag">High-Density</span></div>
+      <div class="body"><h3>Baled Aluminium Scrap</h3>
+        <p>Hydraulic-pressed, high-density bales — consistent shape, easy loading, lower freight per tonne.</p>
+        <div class="chips"><span>Baled</span><span>Sorted</span><span>Ready Lots</span></div>
+        <a class="enq" href="#contact">Quote this material →</a>
+      </div>
+    </article>
+    <article class="prod reveal">
+      <div class="ph"><img src="img/sorted.jpg" alt="Sorted non-ferrous metal scrap"><span class="tag">Non-Ferrous</span></div>
+      <div class="body"><h3>Non-Ferrous Scrap</h3>
+        <p>Aluminium, copper and brass bearing scrap — sorted by grade so buyers get what they paid for, nothing hidden.</p>
+        <div class="chips"><span>Aluminium</span><span>Copper</span><span>Brass</span></div>
+        <a class="enq" href="#contact">Quote this material →</a>
+      </div>
+    </article>
+    <article class="prod reveal d1">
+      <div class="ph"><img src="img/import-yard.jpg" alt="Imported scrap containers at yard"><span class="tag">Imported</span></div>
+      <div class="body"><h3>Imported Lots</h3>
+        <p>Containers sourced from across the globe — including South American section scrap — cleared, sorted and offered as ready lots.</p>
+        <div class="chips"><span>Global Origin</span><span>Container Lots</span><span>Taint Tabor</span></div>
+        <a class="enq" href="#contact">Quote this material →</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<!-- GRADES -->
+<section class="sec" id="grades"><div class="wrap grade-grid">
+  <div class="reveal">
+    <span class="eyebrow">Grade Guide</span>
+    <h2 style="font-size:clamp(28px,3.8vw,44px);font-weight:800;text-transform:uppercase;margin:14px 0 12px">Know Your Grade Before You Quote</h2>
+    <p style="color:var(--muted);max-width:46ch">Tap a grade to see what it is and who buys it. Right grade, right price — that is how long-term trade is built.</p>
+    <div class="grade-btns" id="gradeBtns">
+      <button class="active" data-name="Extrusion <span>6063</span>" data-type="Aluminium profile / section scrap" data-attach="~0.5% on section lots" data-buyer="Remelters, extrusion plants" data-note="Clean alloy, predictable melt recovery">6063 Extrusion</button>
+      <button data-name="Section <span>Scrap</span>" data-type="Aluminium section / profile pieces" data-attach="~0.5%" data-buyer="Secondary smelters, die casters" data-note="Imported lots incl. South America origin">Section</button>
+      <button data-name="Taint <span>Tabor</span>" data-type="Mixed aluminium sheet scrap" data-attach="As per lot inspection" data-buyer="Rolling mills, utensil makers" data-note="Sheet-grade recovery material">Taint Tabor</button>
+      <button data-name="Mixed <span>Non-Ferrous</span>" data-type="Aluminium + copper + brass scrap" data-attach="Sorted before dispatch" data-buyer="Traders, processors" data-note="Grade-wise sorting available">Mixed NF</button>
+    </div>
+  </div>
+  <div class="grade-card reveal d1">
+    <div class="g-name" id="gName">Extrusion <span>6063</span></div>
+    <div class="grade-rows">
+      <div><b>Material</b><span id="gType">Aluminium profile / section scrap</span></div>
+      <div><b>Attachment</b><span id="gAttach">~0.5% on section lots</span></div>
+      <div><b>Typical Buyer</b><span id="gBuyer">Remelters, extrusion plants</span></div>
+      <div><b>Note</b><span id="gNote">Clean alloy, predictable melt recovery</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- PROCESS -->
+<section class="sec" id="process" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal">
+    <span class="eyebrow">How It Works</span>
+    <h2>From Port To Your Plant</h2>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><div class="num">01</div><h3>Source</h3><p>Lots sourced through our global network and authentic suppliers in India.</p></div>
+    <div class="step reveal d1"><div class="num">02</div><h3>Sort</h3><p>Material segregated by grade — extrusion, section, sheet and mixed non-ferrous.</p></div>
+    <div class="step reveal d2"><div class="num">03</div><h3>Bale</h3><p>Hydraulic baling into high-density, uniform bales for safe, cheap transport.</p></div>
+    <div class="step reveal"><div class="num">04</div><h3>Dispatch</h3><p>Ready lots dispatched to genuine buyers with clear quantity and grade terms.</p></div>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact"><div class="wrap contact-grid">
+  <div class="reveal">
+    <span class="eyebrow">Quote Your Lot</span>
+    <h2>Genuine Buyers,<br>Please Quote.</h2>
+    <p class="lead">Tell us the grade, quantity and delivery city. The form prepares your enquiry — send it to us on Instagram DM and we respond with availability.</p>
+    <div class="c-rows">
+      <div class="c-row"><div class="ic">📷</div><div><b>Instagram</b><a href="https://www.instagram.com/metal_impex" target="_blank" rel="noopener">@metal_impex — DM for quotes</a></div></div>
+      <div class="c-row"><div class="ic">📍</div><div><b>Base</b><span>Jaipur, Rajasthan, India</span></div></div>
+      <div class="c-row"><div class="ic">🌍</div><div><b>Sourcing</b><span>Importing from across the globe</span></div></div>
+      <div class="c-row"><div class="ic">♻️</div><div><b>Trade</b><span>Aluminium &amp; non-ferrous scrap — trading, processing, sorting</span></div></div>
+    </div>
+  </div>
+  <form class="quote reveal d1" id="quoteForm">
+    <h3>Lot Enquiry</h3>
+    <p>Buyers and suppliers — both welcome. Genuine enquiries only.</p>
+    <label>I am a</label>
+    <select id="qType"><option>Buyer</option><option>Supplier / Seller</option><option>Trader</option></select>
+    <label>Material / Grade</label>
+    <select id="qMaterial">
+      <option>Aluminium Extrusion 6063</option>
+      <option>Aluminium Section Scrap</option>
+      <option>Taint Tabor</option>
+      <option>Mixed Non-Ferrous Scrap</option>
+      <option>Other Non-Ferrous</option>
+    </select>
+    <label>Quantity (tonnes)</label>
+    <input id="qQty" type="text" placeholder="e.g. 25 tonnes" required>
+    <label>Delivery / Pickup City</label>
+    <input id="qCity" type="text" placeholder="e.g. Jaipur / Delhi / Ahmedabad">
+    <button class="btn btn-orange" type="submit">Prepare Enquiry →</button>
+    <div class="note" id="quoteNote">Your enquiry text will be copied — paste it in our Instagram DM.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <h4>Metal Impex</h4>
+      <p>Sourcing network for aluminium scrap and non-ferrous scrap. Importing from across the globe, processing in Rajasthan, supplying authentic buyers in India.</p>
+    </div>
+    <div><h4>Material</h4><ul>
+      <li><a href="#material">Extrusion 6063</a></li>
+      <li><a href="#material">Section Scrap</a></li>
+      <li><a href="#material">Taint Tabor</a></li>
+      <li><a href="#material">Baled Lots</a></li>
+    </ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="#grades">Grade Guide</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Quote Your Lot</a></li>
+    </ul></div>
+    <div><h4>Contact</h4><ul>
+      <li>Jaipur, Rajasthan, India</li>
+      <li><a href="https://www.instagram.com/metal_impex" target="_blank" rel="noopener">@metal_impex</a></li>
+    </ul></div>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="year"></span> Metal Impex, Jaipur</span>
+    <span>Concept demo website — prepared by Rohan Nanda</span>
+  </div>
+</div></footer>
+
+<div class="mobile-bar">
+  <a class="mb-ig" href="https://www.instagram.com/metal_impex" target="_blank" rel="noopener">📷 Instagram</a>
+  <a class="mb-quote" href="#contact">Quote Your Lot</a>
+  <a class="mb-prod" href="#material">Material</a>
+</div>
+
+<script>
+// scrap pieces for bale animation
+(function(){
+  var box=document.getElementById('scrapPieces'),html='';
+  for(var i=0;i<70;i++){
+    var w=26+Math.round(Math.random()*64),h=10+Math.round(Math.random()*16);
+    html+='<i style="width:'+w+'px;height:'+h+'px"></i>';
+  }
+  box.innerHTML=html;
+})();
+// mobile menu
+var menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',function(){navLinks.classList.toggle('open')});
+navLinks.addEventListener('click',function(){navLinks.classList.remove('open')});
+// marquee duplicate
+var track=document.getElementById('marqueeTrack');track.innerHTML+=track.innerHTML;
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// grade selector
+document.getElementById('gradeBtns').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#gradeBtns button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  document.getElementById('gName').innerHTML=b.dataset.name;
+  document.getElementById('gType').textContent=b.dataset.type;
+  document.getElementById('gAttach').textContent=b.dataset.attach;
+  document.getElementById('gBuyer').textContent=b.dataset.buyer;
+  document.getElementById('gNote').textContent=b.dataset.note;
+});
+// quote form -> copy + Instagram
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var msg='Hello Metal Impex, I am a '+document.getElementById('qType').value+'. '
+    +'Material: '+document.getElementById('qMaterial').value+'. '
+    +'Quantity: '+document.getElementById('qQty').value+'. '
+    +'City: '+(document.getElementById('qCity').value||'-')+'. Please share availability and rate.';
+  var note=document.getElementById('quoteNote');
+  function done(){note.textContent='Enquiry copied. Opening Instagram — paste it in our DM.';window.open('https://www.instagram.com/metal_impex','_blank')}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,done)}else{done()}
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
